@@ -24,7 +24,7 @@ Challenges:
 1. You are expected to come up with your own ideas, and collect and process your own data, just like you will be doing many times in your future career as a data scientist. 
 
 
-Success - NFT badges through the delivery of the projects:  
+Success - Earn an NFT badge through the delivery of all of the below milestones:  
 1. Product problem statement 
 1. Product solution design
 1. Product technical solution design 
